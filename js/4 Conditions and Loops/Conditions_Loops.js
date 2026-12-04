@@ -1,0 +1,164 @@
+//Conditionals and Loops
+//if
+//Age Verification
+let userAge = 23;
+if(userAge >= 18){
+    console.log("You are an Adult");
+}
+
+//product stock
+let productStock = 15;
+if(productStock > 0){
+    console.log("Product Available");
+}
+
+//Payment Verification
+let isPaymentSuccessful = true;
+if(isPaymentSuccessful && true){
+    console.log("Payment Successful");
+}
+
+//Minimum Purchase Amount
+let cartAmount = 1500;
+if(cartAmount >= 999){
+    console.log("Free Delivery Available");
+}
+
+//Login validation
+let username = "admin";
+let password = "12345";
+if(username=== "admin" && password=== "12345"){
+    console.log("Welcome to MyShop");
+}
+
+//if...else
+//Age Verification
+let userAge1 = 16;
+if(userAge1 >= 18){
+    console.log("You are eligible");
+}
+else{
+    console.log("You are not eligible");
+}
+
+//product Availability
+let productStock1 = 0;
+if(productStock1 > 0){
+    console.log("Product Available");
+}
+else{
+    console.log("Out of Stock");
+}
+//Payment Status
+let isPaymentSuccessful1 = false;
+if(isPaymentSuccessful1){
+    console.log("Payment Successful");
+}
+else{
+    console.log("Payment Failed");
+}
+
+//free delivery
+let cartAmount1 = 500;
+if(cartAmount1 >= 999){
+    console.log("Free Delivery");
+}
+else{
+    console.log("Add more products to get Free Delivery");
+}
+
+//login Validation
+let username1 = "admin";
+let password1 = "12345";
+if(username1 === "admin" && password1 === "12345"){
+    console.log("Welcome to MyShop");
+}
+else{
+    console.log("Invalid Username or Password");
+}
+
+//else..if 
+let marks = 56;
+if(marks >= 90){
+    console.log("Grade A");
+}
+else if(marks >= 75){
+    console.log("Grade B");
+}
+else if(marks >= 60){
+    console.log("Grade C");
+}
+else if(marks >= 40){
+    console.log("Grade D");
+}
+else{
+    console.log("Fail");
+}
+
+//MyShop Order Status
+let orderStatus = "shipped";
+if(orderStatus === "pending"){
+    console.log("Order is Pending");
+}
+else if(orderStatus === "shipped"){
+    console.log("Order is on the Way");
+}
+else if(orderStatus === "delivered"){
+    console.log("Order Delivered");
+}
+else{
+    console.log("Invalid Order Status");
+}
+
+//nested if
+let username2 = "admin";
+let password2 = "12345";
+if(username2 === "admin"){
+   
+
+    if(password2 === "12345" ){
+        console.log("Login Successful");
+    }
+    else{
+        console.log("Incorrect Password");
+    }
+}
+else{
+    console.log("Invalid Username");
+}
+
+//Payment and Order System
+let isLoggedIn = true;
+let isPaymentSuccessful2 = true;
+if(isLoggedIn){
+    
+    if(isPaymentSuccessful2){
+
+        console.log("Order Confirmed");
+    }
+    else{
+        console.log("Payment Failed");
+    }
+}
+else{
+    console.log("Please Login First");
+}
+
+//Product Purches System
+let isLoggedIn1 = true;
+let productStock2 = 10;
+if(isLoggedIn1){
+
+    if(productStock2 > 0){
+        console.log("Product Available");
+    }
+    else{
+        console.log("Product out of Stock");
+    }
+}
+else{
+    console.log("Please Login First");
+}
+
+//switch
+
