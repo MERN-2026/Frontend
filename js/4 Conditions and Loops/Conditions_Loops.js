@@ -160,5 +160,65 @@ else{
     console.log("Please Login First");
 }
 
-//switch
+//switch 
+//my shop
+//Order Status System
+let orderStatus1 = "delivered";
+switch(orderStatus1){
+
+    case "pending":
+        console.log("Order is Pending");
+        break;
+    case "shipped":
+        console.log("Order is on the Way");
+        break;
+    case "delivered":
+        console.log("Order Delivered");
+        break;
+    case "cancelled":
+        console.log("Order Cancelled");
+        break;
+    default:
+        console.log("Invalid Order Status");
+}
+
+//Payment Method System
+let paymentMethod = "UPI";
+switch(paymentMethod){
+    case "COD":
+        console.log("Cash on Delivery");
+        break;
+    case "UPI":
+        console.log("UPI Payment");
+        break;
+    case "CARD":
+        console.log("Card Payment");
+        break;
+    case "NETBANKING":
+        console.log("Net Banking");
+        break;
+    default:
+        console.log("Invalid Payment Method");
+}
+
+//My Support Menu
+let menuOption = 2;
+switch (menuOption){
+    case 1:
+        console.log("My Orders");
+        break;
+    case 2:
+        console.log("My Profile");
+        break;
+    case 3:
+        console.log("My Cart");
+        break;
+    case 4:
+        console.log("Customer Support");
+        break;
+    default:
+        console.log("Invalid Menu Option");
+}
+
+// loops
 
