@@ -222,3 +222,116 @@ switch (menuOption){
 
 // loops
 
+// print number 1 to 10
+for (let i = 1; i <= 10 ; i++){
+    console.log(i);
+}
+
+for(let j = 1; j <= 20 ; j++){
+    if (j % 2 === 0){
+    console.log(j);
+    }
+}
+//
+for(let k = 1; k <= 5; k++){
+    console.log("Product",k);
+}
+
+//reverse countdown
+for(let l = 10; l >= 1; l--){
+    console.log(l);
+}
+
+//
+for(let price = 100; price <= 1000; price += 100){
+    console.log(price);
+}
+
+//while Loop
+let num = 10;
+
+while(num >= 1){
+    console.log(num);
+    num--;
+}
+
+//
+let m = 100;
+
+while(m <= 1000){
+    console.log(m);
+    m+=100;
+}
+//
+
+//do while
+let b = 1;
+do{
+    console.log(b);
+    b++;
+}
+while(b <= 10);
+
+   
+let c = 10;
+do{
+    console.log(c);
+    c--;
+}
+while(c >= 1);
+
+//break
+for(let a = 1; a <= 20; a++){
+    if(a === 8){
+        break;
+    }
+    console.log(a);
+}
+
+//continue
+for(let e = 1; e <= 10; e++){
+    if(e === 8 || e === 7){
+        continue;
+    }
+    console.log(e);
+}
+
+//Nested Loops
+let products = ["Mobile", "Laptop"];
+let colors = ["Black", "White"];
+for(let i = 0; i < products.length; i++){
+    for(j = 0; j < colors.length; j++){
+        console.log(products[i], colors[j]);
+    }
+}
+
+//for..of
+let products1 = [
+    "Samsung Mobile",
+    "Apple Laptop",
+    "Smart Watch",
+    "Headphones"
+];
+
+for(let item of products1){
+    console.log("Product:", item);
+}
+
+//
+let company = "GOOGLE";
+for(let name of company){
+    console.log(name);
+}
+
+//for..in
+let product = {
+    name: "Samsung Mobile",
+    price: 15000,
+    brand: "Samsung"
+};
+
+for(let key in product){
+    console.log(key, product[key]);
+}
+
+
