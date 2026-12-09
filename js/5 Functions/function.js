@@ -143,4 +143,5 @@ showProduct();
 
 // makePayment(paymentSuccess);
 
-//
+//Lexical Scope
+
